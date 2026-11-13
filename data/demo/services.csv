@@ -1,0 +1,4 @@
+service_id,name,onion_url,official_source_url,category,approved
+S01,SYNTHETIC-SERVICE-1,http://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.onion,SYNTHETIC-NOT-VERIFIED,DEMO_ONLY,yes
+S02,SYNTHETIC-SERVICE-2,http://bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.onion,SYNTHETIC-NOT-VERIFIED,DEMO_ONLY,yes
+S03,SYNTHETIC-SERVICE-3,http://cccccccccccccccccccccccccccccccccccccccccccccccccccccccc.onion,SYNTHETIC-NOT-VERIFIED,DEMO_ONLY,yes

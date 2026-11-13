@@ -1,0 +1,22 @@
+INSE 6120 Tor + Robin Project - Team Kickoff
+
+Hi Ishavjot and Sahaj,
+
+I am sharing our complete team implementation handbook and starter project folder. We will use one shared private GitHub repository, one approved list of benign onion services and a common CSV format, so all our components work together.
+
+Responsibilities:
+- Ishavjot (Member 1): Tor, approved onion-service reachability, status/error and latency measurements. Output: data/availability.csv.
+- Aniket (Member 2): Robin Docker setup, benign predefined searches, completed/failed search logs and approved results. Outputs: data/robin_runs.csv and data/robin_results.csv.
+- Sahaj (Member 3): data cleaning, statistical calculations, search overlap, figures and reporting. Outputs: results/real/.
+
+First actions today:
+1. Read the 12-page handbook, especially your own member section and the shared data contract.
+2. Extract the starter ZIP and verify Python + VS Code can run.
+3. Sahaj should run the offline synthetic demo before receiving live datasets.
+4. We will jointly approve config/services.csv (public, benign and verified) and config/queries.csv before any real experiment.
+5. Set up our private GitHub repo and work in separate branches. Do not upload API keys, unreviewed onion links, private content or scraped pages.
+
+Use the same session IDs such as D01-AM for every team observation window. Share any blocker with the screenshot/log and exact command; do not change CSV columns without notifying everyone.
+
+Thanks,
+Aniket

@@ -1,0 +1,13 @@
+run_id,session_id,query_id,timestamp_utc,model,rank,service_id,onion_url
+DEMORB1Q1,DEMO-D1-AM,Q01,2026-11-02T00:00:00+00:00,SYNTHETIC,1,S01,http://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.onion
+DEMORB1Q1,DEMO-D1-AM,Q01,2026-11-02T00:00:00+00:00,SYNTHETIC,2,S02,http://bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.onion
+DEMORB1Q2,DEMO-D1-AM,Q02,2026-11-02T00:00:00+00:00,SYNTHETIC,1,S01,http://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.onion
+DEMORB1Q2,DEMO-D1-AM,Q02,2026-11-02T00:00:00+00:00,SYNTHETIC,2,S03,http://cccccccccccccccccccccccccccccccccccccccccccccccccccccccc.onion
+DEMORB2Q1,DEMO-D2-AM,Q01,2026-11-03T00:00:00+00:00,SYNTHETIC,1,S01,http://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.onion
+DEMORB2Q1,DEMO-D2-AM,Q01,2026-11-03T00:00:00+00:00,SYNTHETIC,2,S03,http://cccccccccccccccccccccccccccccccccccccccccccccccccccccccc.onion
+DEMORB2Q2,DEMO-D2-AM,Q02,2026-11-03T00:00:00+00:00,SYNTHETIC,1,S01,http://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.onion
+DEMORB2Q2,DEMO-D2-AM,Q02,2026-11-03T00:00:00+00:00,SYNTHETIC,2,S02,http://bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.onion
+DEMORB3Q1,DEMO-D3-AM,Q01,2026-11-04T00:00:00+00:00,SYNTHETIC,1,S01,http://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.onion
+DEMORB3Q1,DEMO-D3-AM,Q01,2026-11-04T00:00:00+00:00,SYNTHETIC,2,S02,http://bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.onion
+DEMORB3Q2,DEMO-D3-AM,Q02,2026-11-04T00:00:00+00:00,SYNTHETIC,1,S01,http://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.onion
+DEMORB3Q2,DEMO-D3-AM,Q02,2026-11-04T00:00:00+00:00,SYNTHETIC,2,S03,http://cccccccccccccccccccccccccccccccccccccccccccccccccccccccc.onion

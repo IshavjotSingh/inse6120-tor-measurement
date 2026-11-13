@@ -1,0 +1,14 @@
+service_id,name,onion_url,official_source_url,category,approved
+S01,Tor Project Community,http://xmrhfasfg5suueegrnc4gsgyi2tyclcy5oz7f5drnrodmdtob6t2ioyd.onion/,https://onion.torproject.org/,documentation,yes
+S02,Tor Project Collector,http://pgmrispjerzzf2tdzbfp624cg5vpbvdw2q5a3hvtsbsx25vnni767yad.onion/,https://onion.torproject.org/,data service,yes
+S03,Tor Project Bridges,http://yq5jjvr7drkjrelzhut7kgclfuro65jjlivyzfmxiq2kyv5lickrl4qd.onion/,https://onion.torproject.org/,privacy tool,yes
+S04,Tor Project Website,http://2gzyxa5ihm7nsggfxnu52rck2vv4rvmdlkiu3zzui5du4xyclen53wid.onion/,https://onion.torproject.org/,website,yes
+S05,Tor Project Support,http://rzuwtpc4wb3xdzrj3yeajsvm3fkq4vbeubm2tdxaqruzzzgs5dwemlad.onion/,https://onion.torproject.org/,documentation,yes
+S06,Tor Project Blog,http://pzhdfe7jraknpj2qgu5cz2u3i4deuyfwmonvzu5i3nyw4t4bmg7o5pad.onion/,https://onion.torproject.org/,news/blog,yes
+S07,Tor Browser Nightly Builds,http://umj4zbqdfcyevlkgqgpq6foxk3z75zzxsbgt5jqmfxofrbrjh3crbnad.onion/,https://onion.torproject.org/,software distribution,yes
+S08,Stem docs,http://mf34jlghauz5pxjcmdymdqbe5pva4v24logeys446tdrgd5lpsrocmqd.onion/,https://onion.torproject.org/,documentation,yes
+S09,Onion Routing (historical),http://tttyx2vwp7ihml3vkhywwcizv6nbwrikpgeciy3qrow7l7muak2pnhad.onion/,https://onion.torproject.org/,historical archive,yes
+S10,Tor Project Distribution (dist),http://scpalcwstkydpa3y7dbpkjs2dtr7zvtvdbyj3dqwkucfrwyixcl5ptqd.onion/,https://onion.torproject.org/,software distribution,yes
+S11,DuckDuckGo,http://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion/,https://support.torproject.org/onionservices/,search engine,yes
+S12,Tails,http://tzoz3bensgxyzs7da7lpgsn3a74h7hlbm4wa6ytq2tg6ktd57w22vqqd.onion/,https://onion.torproject.org/,privacy tool,yes
+S13,Debian archive mirror,http://2s4yqjx5ul6okpp3f2gaunr2syex5jgbfpfvhxxbbjwnrsvbk5v3qbid.onion/debian/,https://onion.debian.org/,software distribution,yes

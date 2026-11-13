@@ -1,0 +1,6 @@
+query_id,query_text,scope_note,approved
+Q01,Tor Project official onion services,Only approved organization pages,yes
+Q02,privacy organization onion service,Only approved organization pages,yes
+Q03,security research onion documentation,Public technical content only,yes
+Q04,verified news organization onion site,Public organization mirror only,yes
+Q05,official secure communication onion,Only approved publicly documented resources,yes
